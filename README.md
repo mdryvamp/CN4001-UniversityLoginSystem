@@ -65,6 +65,9 @@ The program contains the following programming concepts in Java:
 - Recursion
 - Arrays
 - File Handling
+- Using If/Else & Switch statement
+- Using loops.
+- Method definition and
 
 ## Execution of Program
 
@@ -80,6 +83,3 @@ The following project is created to fulfil the requirements of the subject **CN4
 ---
 **Course**: CN4001 – Software Development  
 **Project**: Secured Login System for University Purpose
-- Using If/Else & Switch statement
-- Using loops.
-- Method definition and
