@@ -1,5 +1,5 @@
-# CN4001-UniversityLoginSystem-Milestone2
-University of East London CN4001 Project Milestone2
+# CN4001-UniversityLoginSystem
+University of East London CN4001 Project
 # Secured Login System for University Use
 
 ## Project Overview
